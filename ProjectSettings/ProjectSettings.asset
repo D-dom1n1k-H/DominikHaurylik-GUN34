@@ -4,7 +4,7 @@
 PlayerSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 26
-  productGUID: ae606bf611862bb4185273e805d10f1b
+  productGUID: fda0c75b11f93ba4692592e0af2cae8d
   AndroidProfiler: 0
   AndroidFilterTouchesWhenObscured: 0
   AndroidEnableSustainedPerformanceMode: 0
@@ -13,7 +13,7 @@ PlayerSettings:
   useOnDemandResources: 0
   accelerometerFrequency: 60
   companyName: DefaultCompany
-  productName: Serialzitation
+  productName: CoroutineHomework
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
@@ -677,14 +677,14 @@ PlayerSettings:
   apiCompatibilityLevelPerPlatform: {}
   m_RenderingPath: 1
   m_MobileRenderingPath: 1
-  metroPackageName: Serialzitation
+  metroPackageName: CoroutineHomework
   metroPackageVersion: 
   metroCertificatePath: 
   metroCertificatePassword: 
   metroCertificateSubject: 
   metroCertificateIssuer: 
   metroCertificateNotAfter: 0000000000000000
-  metroApplicationDescription: Serialzitation
+  metroApplicationDescription: CoroutineHomework
   wsaImages: {}
   metroTileShortName: 
   metroTileShowName: 0
@@ -754,10 +754,10 @@ PlayerSettings:
   apiCompatibilityLevel: 6
   activeInputHandler: 0
   windowsGamepadBackendHint: 0
-  cloudProjectId: 745897ec-78ca-48e2-9633-f2fd4842e74d
+  cloudProjectId: 251443a6-6e18-40bb-8f09-bc7955b5686c
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: Serialzitation
+  projectName: CoroutineHomework
   organizationId: haurylik
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
